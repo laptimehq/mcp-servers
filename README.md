@@ -14,11 +14,25 @@ No Reddit API key, no scraping code, pay per result.
 [![Apify](https://img.shields.io/badge/runs%20on-Apify-1D1D1F)](https://apify.com/laptime?utm_source=github&utm_medium=mcp-servers)
 [![MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-**[Pick a server](#servers)** · **[Add it to your assistant](#add-one-to-your-assistant)** · [Try asking](#try-asking)
+**[Pick a server](#full-servers-per-platform)** · **[Add it to your assistant](#add-one-to-your-assistant)** · [Try asking](#try-asking)
 
 </div>
 
-## Servers
+## Full servers per platform
+
+Want every tool for a platform in one server, with install buttons, a Claude Code plugin and a skill that teaches your assistant the inputs that work? Use these:
+
+| Server | Tools |
+|---|---|
+| [**Reddit MCP**](https://github.com/laptimehq/reddit-mcp) | Posts, full comment threads, search, subreddits, users |
+| [**Instagram MCP**](https://github.com/laptimehq/instagram-mcp) | Profiles, reels with exact views, hashtags, comments, reel transcripts |
+| [**YouTube Transcript MCP**](https://github.com/laptimehq/youtube-transcript-mcp) | YouTube, TikTok, Instagram reel and Douyin transcripts, any video link |
+| [**Web Search MCP**](https://github.com/laptimehq/web-search-mcp) | Web search, pages as Markdown, site crawler, contact details |
+| [**Ad Library MCP**](https://github.com/laptimehq/facebook-ad-library-mcp) | Meta Ad Library, TikTok ads, Google Ads Transparency |
+| [**Job Search MCP**](https://github.com/laptimehq/job-search-mcp) | Google Jobs, Greenhouse, Lever, Workday and other ATS boards |
+| [**Threads MCP**](https://github.com/laptimehq/threads-mcp) | Profiles, posts, replies, keyword search |
+
+## Single-tool servers
 
 | | Server | What your assistant can do | URL | Price |
 |---|---|---|---|---|
