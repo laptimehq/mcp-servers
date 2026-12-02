@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.laptimehq/1688-scraper",
+  "title": "1688 Scraper",
+  "description": "1688.com offers and suppliers: CNY and USD prices, MOQ, sales, SKUs, English titles.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/laptime/1688-scraper?utm_source=mcp-registry&utm_medium=registry",
+  "repository": {
+    "url": "https://github.com/laptimehq/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/1688-scraper"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=laptime/1688-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token as 'Bearer <token>' (Apify Console > Settings > API & Integrations). Leave empty to sign in to Apify with OAuth.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

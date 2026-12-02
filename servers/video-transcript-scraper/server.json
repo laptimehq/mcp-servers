@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.laptimehq/video-transcript-scraper",
+  "title": "Video Transcripts",
+  "description": "Transcripts of YouTube, TikTok, Instagram, Facebook and X videos, speech-to-text fallback.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/laptime/video-transcript-scraper?utm_source=mcp-registry&utm_medium=registry",
+  "repository": {
+    "url": "https://github.com/laptimehq/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/video-transcript-scraper"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=laptime/video-transcript-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token as 'Bearer <token>' (Apify Console > Settings > API & Integrations). Leave empty to sign in to Apify with OAuth.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

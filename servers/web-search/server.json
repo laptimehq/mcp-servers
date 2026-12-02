@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.laptimehq/web-search",
+  "title": "Web Search for AI Agents",
+  "description": "Web search results (title, URL, snippet, date) and top pages as Markdown, for AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/laptime/web-search?utm_source=mcp-registry&utm_medium=registry",
+  "repository": {
+    "url": "https://github.com/laptimehq/mcp-servers",
+    "source": "github",
+    "subfolder": "servers/web-search"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=laptime/web-search",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token as 'Bearer <token>' (Apify Console > Settings > API & Integrations). Leave empty to sign in to Apify with OAuth.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
