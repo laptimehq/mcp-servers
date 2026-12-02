@@ -1,34 +1,49 @@
-# Laptime MCP servers: Reddit, 1688, Threads, transcripts and web search for AI assistants
+<div align="center">
 
-Remote MCP servers for Claude, Cursor, VS Code, ChatGPT and other AI assistants. Each one is [Apify's hosted MCP server](https://docs.apify.com/platform/integrations/mcp) with one [Laptime](https://apify.com/laptime?utm_source=github&utm_medium=mcp-servers) Actor preselected, so your assistant gets a single, focused tool. These are the `server.json` entries for the [official MCP Registry](https://registry.modelcontextprotocol.io) (`io.github.laptimehq/*`).
+<img src="https://raw.githubusercontent.com/laptimehq/mcp-servers/main/docs/media/banner.png" alt="Laptime MCP servers: live web data for your AI assistant" width="820">
 
-| Server | Tool your assistant gets | URL | Price on Apify (2026-12-02) |
-|---|---|---|---|
-| [Reddit Scraper](https://apify.com/laptime/reddit-scraper?utm_source=github&utm_medium=mcp-servers) | Reddit posts, comments, searches, subreddits and users, no Reddit API key | `https://mcp.apify.com/?tools=laptime/reddit-scraper` | $0.99 / 1K posts, $0.49 / 1K comments |
-| [1688 Scraper](https://apify.com/laptime/1688-scraper?utm_source=github&utm_medium=mcp-servers) | 1688.com offers and suppliers with CNY and USD prices, MOQ, sales, SKUs | `https://mcp.apify.com/?tools=laptime/1688-scraper` | $0.99 / 1K offers |
-| [Threads Scraper](https://apify.com/laptime/threads-scraper?utm_source=github&utm_medium=mcp-servers) | Threads posts, replies, profiles and keyword search | `https://mcp.apify.com/?tools=laptime/threads-scraper` | $1.49 / 1K posts, $0.99 / 1K replies, $1.99 / 1K profiles |
-| [Instagram Reels Transcripts](https://apify.com/laptime/instagram-reels-transcript-scraper?utm_source=github&utm_medium=mcp-servers) | Reel links or a profile to transcripts with timestamps and the hook | `https://mcp.apify.com/?tools=laptime/instagram-reels-transcript-scraper` | $3.99 / 1K reels |
-| [Video Transcripts](https://apify.com/laptime/video-transcript-scraper?utm_source=github&utm_medium=mcp-servers) | YouTube, TikTok, Instagram, Facebook and X transcripts | `https://mcp.apify.com/?tools=laptime/video-transcript-scraper` | $1.99 / 1K transcripts (speech-to-text $3.99 / 1K) |
-| [Web Search for AI Agents](https://apify.com/laptime/web-search?utm_source=github&utm_medium=mcp-servers) | Web results (title, URL, snippet, date) and top pages as Markdown | `https://mcp.apify.com/?tools=laptime/web-search` | $1 / 1K searches |
+# MCP servers for Reddit, 1688, Threads, transcripts and web search
 
-Prices are pay per result at Apify's free-tier list price, with no start fee. Apify's free plan includes $5 of usage a month. Besides the Actor's own tool, the server can add Apify's helper tools for reading run results (`get-actor-run`, `get-dataset-items`).
+**Your AI assistant can't read Reddit, 1688 or a reel. With one URL, it can.**
+
+Add a server to Claude, ChatGPT, Cursor or VS Code and your assistant gets one focused tool<br>
+for live data: Reddit threads, Chinese wholesale prices, Threads posts, video transcripts or web search.<br>
+No Reddit API key, no scraping code, pay per result.
+
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.laptimehq-FF5A1F)](https://registry.modelcontextprotocol.io)
+[![Apify](https://img.shields.io/badge/runs%20on-Apify-1D1D1F)](https://apify.com/laptime?utm_source=github&utm_medium=mcp-servers)
+[![MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+**[Pick a server](#servers)** · **[Add it to your assistant](#add-one-to-your-assistant)** · [Try asking](#try-asking)
+
+</div>
+
+## Servers
+
+| | Server | What your assistant can do | URL | Price |
+|---|---|---|---|---|
+| <img src="docs/media/icons/reddit-scraper.png" width="40" alt=""> | [**Reddit**](https://apify.com/laptime/reddit-scraper?utm_source=github&utm_medium=mcp-servers) | Read posts, comment trees, searches, subreddits and users | `https://mcp.apify.com/?tools=laptime/reddit-scraper` | $0.99 / 1K posts |
+| <img src="docs/media/icons/1688-scraper.png" width="40" alt=""> | [**1688**](https://apify.com/laptime/1688-scraper?utm_source=github&utm_medium=mcp-servers) | Find suppliers with CNY and USD prices, MOQ, sales and every SKU | `https://mcp.apify.com/?tools=laptime/1688-scraper` | $0.99 / 1K offers |
+| <img src="docs/media/icons/threads-scraper.png" width="40" alt=""> | [**Threads**](https://apify.com/laptime/threads-scraper?utm_source=github&utm_medium=mcp-servers) | Read posts, replies and profiles, and search by keyword | `https://mcp.apify.com/?tools=laptime/threads-scraper` | $1.49 / 1K posts |
+| <img src="docs/media/icons/instagram-reels-transcript-scraper.png" width="40" alt=""> | [**Reels transcripts**](https://apify.com/laptime/instagram-reels-transcript-scraper?utm_source=github&utm_medium=mcp-servers) | Turn reels or a whole profile into text with timestamps and the hook | `https://mcp.apify.com/?tools=laptime/instagram-reels-transcript-scraper` | $3.99 / 1K reels |
+| <img src="docs/media/icons/video-transcript-scraper.png" width="40" alt=""> | [**Video transcripts**](https://apify.com/laptime/video-transcript-scraper?utm_source=github&utm_medium=mcp-servers) | Transcribe YouTube, TikTok, Instagram, Facebook and X videos | `https://mcp.apify.com/?tools=laptime/video-transcript-scraper` | $1.99 / 1K transcripts |
+| <img src="docs/media/icons/web-search.png" width="40" alt=""> | [**Web search**](https://apify.com/laptime/web-search?utm_source=github&utm_medium=mcp-servers) | Search the web and read the top pages as Markdown | `https://mcp.apify.com/?tools=laptime/web-search` | $1 / 1K searches |
+
+Pay per result, no start fee, no subscription. Apify's free plan includes $5 of usage every month. Prices from 2026-12-02; each server's page has the full list.
 
 ## Add one to your assistant
 
-Pick a URL from the table. You sign in to Apify with OAuth in the browser on first use, or pass an [Apify API token](https://console.apify.com/settings/integrations) as a Bearer header.
+Pick a URL from the table. The first time, you sign in to Apify in the browser (OAuth), or you pass an [Apify API token](https://console.apify.com/settings/integrations) as a Bearer header.
 
-**Claude (claude.ai and Claude Desktop):** *Settings → Connectors → Add custom connector*, paste the URL, then sign in to Apify when asked.
+**Claude (claude.ai and Claude Desktop):** *Settings → Connectors → Add custom connector*, paste the URL, sign in to Apify.
 
 **Claude Code:**
 
 ```bash
 claude mcp add --transport http reddit "https://mcp.apify.com/?tools=laptime/reddit-scraper"
-# or with a token instead of OAuth:
-claude mcp add --transport http reddit "https://mcp.apify.com/?tools=laptime/reddit-scraper" \
-  --header "Authorization: Bearer $APIFY_TOKEN"
 ```
 
-**Cursor** (`~/.cursor/mcp.json`), **VS Code** and other clients that take an `mcpServers` JSON:
+**Cursor, VS Code** and other clients with an `mcpServers` JSON:
 
 ```json
 {
@@ -41,18 +56,30 @@ claude mcp add --transport http reddit "https://mcp.apify.com/?tools=laptime/red
 }
 ```
 
-Leave out `headers` to sign in with OAuth instead. Several Actors in one server: `https://mcp.apify.com/?tools=laptime/reddit-scraper,laptime/web-search`.
+Leave out `headers` to sign in with OAuth. Want several in one server? Join them: `?tools=laptime/reddit-scraper,laptime/web-search`.
 
-**Try asking:** "What do people on r/selfhosted recommend for backups this month? Summarise the top threads." · "Find 1688 factories for silicone phone cases under 10 yuan, with MOQ and USD price." · "Transcribe this reel and give me the hook: https://www.instagram.com/reel/..."
+## Try asking
 
-## Checked
+- "What do people on r/selfhosted recommend for backups this month? Summarise the top threads."
+- "Find 1688 factories for silicone phone cases under 10 yuan, with MOQ and the price in USD."
+- "Transcribe this reel and give me the hook: https://www.instagram.com/reel/..."
+- "Search the web for this week's reviews of the Framework 13 and summarise what changed."
 
-On 2026-12-02 each URL above answered an MCP `initialize` and `tools/list` with the Actor's tool (`laptime--<actor>`) when called with an Apify token.
+## Why these
 
-## Publishing (maintainers)
+- **One tool, not fifty.** Each URL preselects one Actor, so your assistant sees a single clear tool instead of a catalogue to search through.
+- **Live data, not a cached index.** Every call runs the scraper now, on Apify's servers, and returns clean JSON your assistant can quote.
+- **Fast, and timed.** Laptime measures its scrapers and publishes the numbers on each Actor's page.
+- **In the official [MCP Registry](https://registry.modelcontextprotocol.io)** under `io.github.laptimehq/*`, so registry-aware clients can find them.
 
-`.github/workflows/registry.yml` validates every `servers/*/server.json` on push. Run it by hand with **publish** checked to publish to the official MCP Registry through GitHub OIDC (no stored token). To change a listing, bump its `version`.
+<details>
+<summary>For maintainers</summary>
+<br>
 
-## About
+`.github/workflows/registry.yml` validates every `servers/*/server.json` on push. Run it by hand with **publish** checked to publish to the official MCP Registry through GitHub OIDC (no stored token). To change a listing, bump its `version`. Each URL was checked on 2026-12-02 with an MCP `initialize` and `tools/list` call.
 
-Made by Laptime, the author of these Actors on Apify. The MCP server itself is Apify's ([apify/apify-mcp-server](https://github.com/apify/apify-mcp-server)). MIT licence.
+</details>
+
+---
+
+<sub>Made by <a href="https://apify.com/laptime?utm_source=github&utm_medium=mcp-servers">Laptime</a>. The MCP server itself is Apify's (<a href="https://github.com/apify/apify-mcp-server">apify/apify-mcp-server</a>). Not affiliated with Reddit, Alibaba, Meta, Google or the MCP project. MIT licensed.</sub>
