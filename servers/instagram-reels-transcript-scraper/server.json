@@ -4,7 +4,7 @@
   "title": "Instagram Reels Transcripts",
   "description": "Instagram reels to text: transcripts with timestamps, the hook, optional AI summary.",
   "version": "1.0.0",
-  "websiteUrl": "https://apify.com/laptime/instagram-reels-transcript-scraper?utm_source=mcp-registry&utm_medium=registry",
+  "websiteUrl": "https://apify.com/laptime/instagram-reels-transcript-scraper?utm_source=mcp-registry&utm_medium=registry&fpr=0ojymf",
   "repository": {
     "url": "https://github.com/laptimehq/mcp-servers",
     "source": "github",

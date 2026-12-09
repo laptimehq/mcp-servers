@@ -11,7 +11,7 @@ for live data: Reddit threads, Chinese wholesale prices, Threads posts, video tr
 No Reddit API key, no scraping code, pay per result.
 
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.laptimehq-FF5A1F)](https://registry.modelcontextprotocol.io)
-[![Apify](https://img.shields.io/badge/runs%20on-Apify-1D1D1F)](https://apify.com/laptime?utm_source=github&utm_medium=mcp-servers)
+[![Apify](https://img.shields.io/badge/runs%20on-Apify-1D1D1F)](https://apify.com/laptime?utm_source=github&utm_medium=mcp-servers&fpr=0ojymf)
 [![MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 **[Pick a server](#full-servers-per-platform)** · **[Add it to your assistant](#add-one-to-your-assistant)** · [Try asking](#try-asking)
@@ -36,12 +36,12 @@ Want every tool for a platform in one server, with install buttons, a Claude Cod
 
 | | Server | What your assistant can do | URL | Price |
 |---|---|---|---|---|
-| <img src="docs/media/icons/reddit-scraper.png" width="40" alt=""> | [**Reddit**](https://apify.com/laptime/reddit-scraper?utm_source=github&utm_medium=mcp-servers) | Read posts, comment trees, searches, subreddits and users | `https://mcp.apify.com/?tools=laptime/reddit-scraper` | $0.99 / 1K posts |
-| <img src="docs/media/icons/1688-scraper.png" width="40" alt=""> | [**1688**](https://apify.com/laptime/1688-scraper?utm_source=github&utm_medium=mcp-servers) | Find suppliers with CNY and USD prices, MOQ, sales and every SKU | `https://mcp.apify.com/?tools=laptime/1688-scraper` | $0.99 / 1K offers |
-| <img src="docs/media/icons/threads-scraper.png" width="40" alt=""> | [**Threads**](https://apify.com/laptime/threads-scraper?utm_source=github&utm_medium=mcp-servers) | Read posts, replies and profiles, and search by keyword | `https://mcp.apify.com/?tools=laptime/threads-scraper` | $1.49 / 1K posts |
-| <img src="docs/media/icons/instagram-reels-transcript-scraper.png" width="40" alt=""> | [**Reels transcripts**](https://apify.com/laptime/instagram-reels-transcript-scraper?utm_source=github&utm_medium=mcp-servers) | Turn reels or a whole profile into text with timestamps and the hook | `https://mcp.apify.com/?tools=laptime/instagram-reels-transcript-scraper` | $3.99 / 1K reels |
-| <img src="docs/media/icons/video-transcript-scraper.png" width="40" alt=""> | [**Video transcripts**](https://apify.com/laptime/video-transcript-scraper?utm_source=github&utm_medium=mcp-servers) | Transcribe YouTube, TikTok, Instagram, Facebook and X videos | `https://mcp.apify.com/?tools=laptime/video-transcript-scraper` | $1.99 / 1K transcripts |
-| <img src="docs/media/icons/web-search.png" width="40" alt=""> | [**Web search**](https://apify.com/laptime/web-search?utm_source=github&utm_medium=mcp-servers) | Search the web and read the top pages as Markdown | `https://mcp.apify.com/?tools=laptime/web-search` | $1 / 1K searches |
+| <img src="docs/media/icons/reddit-scraper.png" width="40" alt=""> | [**Reddit**](https://apify.com/laptime/reddit-scraper?utm_source=github&utm_medium=mcp-servers&fpr=0ojymf) | Read posts, comment trees, searches, subreddits and users | `https://mcp.apify.com/?tools=laptime/reddit-scraper` | $0.99 / 1K posts |
+| <img src="docs/media/icons/1688-scraper.png" width="40" alt=""> | [**1688**](https://apify.com/laptime/1688-scraper?utm_source=github&utm_medium=mcp-servers&fpr=0ojymf) | Find suppliers with CNY and USD prices, MOQ, sales and every SKU | `https://mcp.apify.com/?tools=laptime/1688-scraper` | $0.99 / 1K offers |
+| <img src="docs/media/icons/threads-scraper.png" width="40" alt=""> | [**Threads**](https://apify.com/laptime/threads-scraper?utm_source=github&utm_medium=mcp-servers&fpr=0ojymf) | Read posts, replies and profiles, and search by keyword | `https://mcp.apify.com/?tools=laptime/threads-scraper` | $1.49 / 1K posts |
+| <img src="docs/media/icons/instagram-reels-transcript-scraper.png" width="40" alt=""> | [**Reels transcripts**](https://apify.com/laptime/instagram-reels-transcript-scraper?utm_source=github&utm_medium=mcp-servers&fpr=0ojymf) | Turn reels or a whole profile into text with timestamps and the hook | `https://mcp.apify.com/?tools=laptime/instagram-reels-transcript-scraper` | $3.99 / 1K reels |
+| <img src="docs/media/icons/video-transcript-scraper.png" width="40" alt=""> | [**Video transcripts**](https://apify.com/laptime/video-transcript-scraper?utm_source=github&utm_medium=mcp-servers&fpr=0ojymf) | Transcribe YouTube, TikTok, Instagram, Facebook and X videos | `https://mcp.apify.com/?tools=laptime/video-transcript-scraper` | $1.99 / 1K transcripts |
+| <img src="docs/media/icons/web-search.png" width="40" alt=""> | [**Web search**](https://apify.com/laptime/web-search?utm_source=github&utm_medium=mcp-servers&fpr=0ojymf) | Search the web and read the top pages as Markdown | `https://mcp.apify.com/?tools=laptime/web-search` | $1 / 1K searches |
 
 Pay per result, no start fee, no subscription. Apify's free plan includes $5 of usage every month. Prices from 2026-12-02; each server's page has the full list.
 
@@ -96,4 +96,4 @@ Leave out `headers` to sign in with OAuth. Want several in one server? Join them
 
 ---
 
-<sub>Made by <a href="https://apify.com/laptime?utm_source=github&utm_medium=mcp-servers">Laptime</a>. The MCP server itself is Apify's (<a href="https://github.com/apify/apify-mcp-server">apify/apify-mcp-server</a>). Not affiliated with Reddit, Alibaba, Meta, Google or the MCP project. MIT licensed.</sub>
+<sub>Made by <a href="https://apify.com/laptime?utm_source=github&utm_medium=mcp-servers&fpr=0ojymf">Laptime</a>. The MCP server itself is Apify's (<a href="https://github.com/apify/apify-mcp-server">apify/apify-mcp-server</a>). Not affiliated with Reddit, Alibaba, Meta, Google or the MCP project. MIT licensed.</sub>

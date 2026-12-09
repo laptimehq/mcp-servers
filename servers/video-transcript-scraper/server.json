@@ -4,7 +4,7 @@
   "title": "Video Transcripts",
   "description": "Transcripts of YouTube, TikTok, Instagram, Facebook and X videos, speech-to-text fallback.",
   "version": "1.0.0",
-  "websiteUrl": "https://apify.com/laptime/video-transcript-scraper?utm_source=mcp-registry&utm_medium=registry",
+  "websiteUrl": "https://apify.com/laptime/video-transcript-scraper?utm_source=mcp-registry&utm_medium=registry&fpr=0ojymf",
   "repository": {
     "url": "https://github.com/laptimehq/mcp-servers",
     "source": "github",

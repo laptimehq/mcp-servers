@@ -4,7 +4,7 @@
   "title": "Reddit Scraper",
   "description": "Reddit posts, comments, searches, subreddits and users, no Reddit API key. Runs on Apify.",
   "version": "1.0.0",
-  "websiteUrl": "https://apify.com/laptime/reddit-scraper?utm_source=mcp-registry&utm_medium=registry",
+  "websiteUrl": "https://apify.com/laptime/reddit-scraper?utm_source=mcp-registry&utm_medium=registry&fpr=0ojymf",
   "repository": {
     "url": "https://github.com/laptimehq/mcp-servers",
     "source": "github",

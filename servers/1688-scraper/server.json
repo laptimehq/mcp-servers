@@ -4,7 +4,7 @@
   "title": "1688 Scraper",
   "description": "1688.com offers and suppliers: CNY and USD prices, MOQ, sales, SKUs, English titles.",
   "version": "1.0.0",
-  "websiteUrl": "https://apify.com/laptime/1688-scraper?utm_source=mcp-registry&utm_medium=registry",
+  "websiteUrl": "https://apify.com/laptime/1688-scraper?utm_source=mcp-registry&utm_medium=registry&fpr=0ojymf",
   "repository": {
     "url": "https://github.com/laptimehq/mcp-servers",
     "source": "github",
